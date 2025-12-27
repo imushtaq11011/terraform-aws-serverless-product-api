@@ -1,0 +1,27 @@
+# Terraform directories and files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+
+# Terraform variable files
+terraform.tfvars
+
+# AWS credentials (safety)
+.env
+.env.*
+
+# Lambda build artifacts
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
