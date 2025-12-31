@@ -44,6 +44,8 @@ The project follows a serverless architecture:
 ---
 
 ## Project Structure
+```text
+.
 root-project-folder
 │
 ├── modules
